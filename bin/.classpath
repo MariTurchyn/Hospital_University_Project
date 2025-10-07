@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-17">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="C:/Users/user/Desktop/מערכות מידע/תכנות מונחה עצמים/HW/HW3/VLCJ/jna-5.5.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/user/Desktop/מערכות מידע/תכנות מונחה עצמים/HW/HW3/VLCJ/jna-platform-5.5.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/user/Desktop/מערכות מידע/תכנות מונחה עצמים/HW/HW3/VLCJ/vlcj-4.8.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/user/Desktop/מערכות מידע/תכנות מונחה עצמים/HW/HW3/VLCJ/vlcj-natives-4.8.3.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
